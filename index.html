@@ -3,31 +3,194 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Paisa: a calm, private expense tracker for India. Your money records stay on your phone.">
-<title>Paisa · a calm, private expense tracker</title>
+<title>Paisa · Know what's safe to spend today</title>
+<meta name="description" content="Paisa is a calm, private expense tracker for India. One daily number for what's safe to spend. No account, no ads, and your records stay on your phone.">
+<meta name="theme-color" content="#F7F3EC" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141210" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Paisa · Know what's safe to spend today">
+<meta property="og:description" content="A calm, private expense tracker for India. Your records stay on your phone.">
+<meta property="og:image" content="https://thepaisa.in/assets/icon-512.png">
+<meta property="og:url" content="https://thepaisa.in/">
+<link rel="icon" href="assets/icon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/icon-180.png">
+<link rel="preload" href="assets/PlusJakartaSans.ttf" as="font" type="font/ttf" crossorigin>
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<div class="check" role="presentation"></div>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/icon-180.png" alt="" width="30" height="30">Paisa</a>
+    <nav aria-label="Site">
+      <a class="hide-sm" href="#features">Features</a>
+      <a href="#privacy">Privacy</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+    </nav>
+    <a class="pill" href="#get">Coming soon</a>
+  </div>
+</header>
+
 <main>
-<nav aria-label="Site"><a href="index.html" aria-current="page">Home</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
-<h1><svg aria-hidden="true" width="44" height="44" viewBox="0 0 44 44" style="vertical-align:middle"><circle cx="22" cy="22" r="20" fill="none" stroke="currentColor" stroke-width="2"/><text x="22" y="29" text-anchor="middle" font-family="Georgia,serif" font-size="22" font-weight="700" fill="currentColor">&#8377;</text></svg> Paisa</h1>
-<p class="pitch">A calm, private expense tracker for India. Your money records stay on your phone.</p>
-<ul class="points">
-<li><strong>On your phone.</strong> Spends, budgets, goals and bills are stored on your device, not on our servers. We don't run a server for your data, and the app has no ads and no analytics of our own. The few exceptions, like app-store purchases, are explained in the <a href="privacy.html">privacy policy</a>.</li>
-<li><strong>No Paisa account.</strong> No sign-up, no phone number, no OTP. Open the app and start logging.</li>
-<li><strong>A daily &ldquo;safe to spend&rdquo; figure.</strong> One number for today, in &#8377;, worked out from what's left after your upcoming bills. It absorbs a bad day instead of scolding you.</li>
-<li><strong>Meet Gilu.</strong> A small Indian palm squirrel in a red-and-white gamcha who shows how your month is going &mdash; warm, never guilt-tripping.</li>
-<li><strong>Spends caught for you.</strong> On Android, bank SMS can be read on the phone to spot spends, or you can choose the version that never asks for SMS. On iPhone, use Apple Shortcuts automations you set up yourself.</li>
-<li><strong>Bills, splits and goals.</strong> Reminders before bills are due, &ldquo;Mark paid&rdquo; in one tap, splits with friends, and savings goals.</li>
-<li><strong>Backups you control.</strong> Backup files are encrypted with a passcode only you know.</li>
-</ul>
-<p class="soon">Coming soon to the App Store and Google Play.</p>
-<h2>Legal</h2>
-<p><a href="privacy.html">Privacy Policy</a> &middot; <a href="terms.html">Terms of Use</a></p>
-<h2>Contact</h2>
-<p>Karthik Varma Mudunuri<br><a href="mailto:support@thepaisa.in">support@thepaisa.in</a></p>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><i></i>Made for India · iPhone &amp; Android</span>
+      <h1>Know what's <em>safe to spend</em> today.</h1>
+      <p class="lede">Paisa turns your month into one calm number. Log a spend in seconds, see your bills coming, and keep every record on your own phone.</p>
+      <div class="cta" id="get">
+        <span class="store"><small>Coming soon on the</small><b>App Store</b></span>
+        <span class="store"><small>Coming soon on</small><b>Google Play</b></span>
+      </div>
+      <div class="trust"><span>No account</span><span>No ads</span><span>No analytics of our own</span><span>Your data stays on your phone</span></div>
+    </div>
+    <div class="stage">
+      <div class="phone"><img src="assets/iphone-6.9-6-light-or-dark.webp" alt="Paisa home screen in dark mode showing ₹636 safe to spend today, on pace for the month" width="720" height="1564" fetchpriority="high"></div>
+      <img class="gilu" src="assets/gilu-celebrating.webp" alt="" width="360" height="360">
+      <div class="badge" aria-hidden="true">Safe today<b class="num">₹636</b>On pace</div>
+    </div>
+  </div>
+</section>
+
+<div id="features"></div>
+<section>
+  <div class="wrap">
+    <div class="feature">
+      <div class="copy">
+        <p class="kicker">One number</p>
+        <h2>Today's amount, worked out for you.</h2>
+        <p class="sub">Paisa looks at what's left, takes out the bills still due this month, and spreads the rest across the days ahead. A big day doesn't wreck the month: it just adjusts tomorrow.</p>
+        <ul>
+          <li><b>Safe to spend today</b>, in ₹, with a pace bar for the month</li>
+          <li><b>A plain forecast</b>, like "about ₹599 left on 31 Dec"</li>
+          <li><b>Start your month any day</b>, to match your salary</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="assets/iphone-6.9-1-safe-to-spend-today.webp" alt="Safe to spend card with pace bar and forecast" loading="lazy" width="720" height="1564"></div></div>
+    </div>
+
+    <div class="feature flip">
+      <div class="copy">
+        <p class="kicker">Fast to log</p>
+        <h2>Add a spend before your chai cools.</h2>
+        <p class="sub">A keypad that opens ready, categories one tap away, and the rest filled in for you.</p>
+        <ul>
+          <li><b>On Android</b>, bank texts can be read on the phone to log spends for you. Or pick the version that never asks for SMS.</li>
+          <li><b>On iPhone</b>, use Apple Shortcuts, or share a message or screenshot to Paisa.</li>
+          <li><b>Import a statement</b>, read on your phone, never uploaded.</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="assets/iphone-6.9-2-add-in-seconds.webp" alt="Add screen with ₹450 entered and category chips" loading="lazy" width="720" height="1564"></div></div>
+    </div>
+
+    <div class="feature">
+      <div class="copy">
+        <p class="kicker">Clear picture</p>
+        <h2>See where your paisa went.</h2>
+        <p class="sub">Your month at a glance: the trend against last month and the categories that took the most, without spreadsheets.</p>
+        <ul>
+          <li><b>Month-to-date chart</b> against last month</li>
+          <li><b>Category totals</b> you can tap into</li>
+          <li><b>Ask Paisa</b> a question about your spending, answered on your phone</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="assets/iphone-6.9-3-where-it-went.webp" alt="Insights screen with monthly spending chart and category bars" loading="lazy" width="720" height="1564"></div></div>
+    </div>
+
+    <div class="feature flip">
+      <div class="copy">
+        <p class="kicker">Bills &amp; splits</p>
+        <h2>Never get surprised by a due date.</h2>
+        <p class="sub">See what's coming on a calendar, get a reminder the day before, and mark it paid in one tap.</p>
+        <ul>
+          <li><b>Remind me</b> the day before a bill</li>
+          <li><b>Mark paid</b> logs the spend for you, with Undo</li>
+          <li><b>Splits</b> with friends and savings goals</li>
+        </ul>
+      </div>
+      <div class="shot"><div class="phone sm"><img src="assets/iphone-6.9-4-never-miss-a-bill.webp" alt="Upcoming bills calendar for December" loading="lazy" width="720" height="1564"></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="privacy" style="padding-top:24px">
+  <div class="band">
+    <div class="wrap" style="padding:0">
+      <p class="kicker">Private by design</p>
+      <h2>Your money records stay on your phone.</h2>
+      <p class="sub">There's no Paisa account and no server of ours holding your spends. We, the people who make Paisa, can't see your balances, because we never receive them.</p>
+      <div class="grid4">
+        <div class="tile"><h3>No sign-up</h3><p>No email, no phone number, no OTP. Open the app and start.</p></div>
+        <div class="tile"><h3>Read on the phone</h3><p>Bank texts, statements and screenshots are read on your device, never uploaded to us.</p></div>
+        <div class="tile"><h3>Encrypted backups</h3><p>Backup files are locked with a passcode only you know. Keep them wherever you like.</p></div>
+        <div class="tile"><h3>App lock</h3><p>Use your phone's own face, fingerprint or screen lock to keep Paisa private.</p></div>
+      </div>
+      <p style="margin:28px 0 0;font-size:15px;color:#CFC7BB">The few exceptions, like app-store purchases and Google's text-recognition diagnostics on Android, are spelled out in our <a href="privacy.html">privacy policy</a>.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <p class="kicker">Meet Gilu</p>
+    <h2>A small squirrel who keeps you company.</h2>
+    <p class="sub">Gilu, an Indian palm squirrel in a red-and-white gamcha, reacts to how your month is going. Warm, never preachy.</p>
+    <div class="moods">
+      <div class="mood"><img src="assets/gilu-calm.webp" alt="Gilu, calm" width="360" height="360"><div><q>Right on pace.</q><small>Calm</small></div></div>
+      <div class="mood"><img src="assets/gilu-proud.webp" alt="Gilu, proud, holding a rupee coin" width="360" height="360"><div><q>Saved ₹2,799 last cycle.</q><small>Proud</small></div></div>
+      <div class="mood"><img src="assets/gilu-celebrating.webp" alt="Gilu, celebrating with coins" width="360" height="360"><div><q>4 days under pace in a row.</q><small>Celebrating</small></div></div>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:24px">
+  <div class="wrap center">
+    <p class="kicker">Every screen</p>
+    <h2>Built for big screens and foldables too.</h2>
+    <p class="sub">On a fold or a tablet, Paisa spreads out into columns, so your day, your trend and your bills sit side by side.</p>
+    <div class="wide"><img src="assets/duo-inner-landscape-1-home-light.webp" alt="Paisa on a large foldable screen: safe to spend, spending pace chart, where it went, and this week" width="1200" height="844"></div>
+    <div class="cards3">
+      <div class="card"><h3>Light or dark</h3><p>Paper-light by day, a soft dark at night. It follows your phone.</p></div>
+      <div class="card"><h3>Widgets</h3><p>Today's amount on your home screen, without opening the app.</p></div>
+      <div class="card"><h3>Large text ready</h3><p>Tested with bigger text sizes and screen readers on both platforms.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap center">
+    <p class="kicker">Questions</p>
+    <h2>Good to know</h2>
+  </div>
+  <div class="wrap">
+    <div class="faq">
+      <details><summary>Is Paisa free?</summary><p>Yes, Paisa is free to download and use. Paisa Pro is optional and adds extras like advanced charts, tax tags and export, more goals, and themes. Purchases go through the App Store or Google Play.</p></details>
+      <details><summary>Do I need to link my bank?</summary><p>No. Paisa never asks for your bank login, card number, UPI PIN or OTP. You log spends yourself, or let Paisa read bank texts on your Android phone, or use Apple Shortcuts on iPhone.</p></details>
+      <details><summary>Does Paisa read my SMS?</summary><p>Only the full Android version, only with your permission, and only on your phone. It picks out bank and card messages to record money spent and received. There's also an Android version that never asks for SMS.</p></details>
+      <details><summary>What happens if I lose my phone?</summary><p>Your records live on your phone, so make a backup. Backups are encrypted with a passcode you choose, and you can save them wherever you like. We can't recover data for you, because we never have it.</p></details>
+      <details><summary>When can I get it?</summary><p>Paisa is coming soon to the App Store and Google Play. Questions in the meantime? Write to <a href="mailto:support@thepaisa.in">support@thepaisa.in</a>.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="closing">
+  <div class="wrap">
+    <img src="assets/gilu-proud.webp" alt="" width="360" height="360">
+    <h2>A calmer month starts today.</h2>
+    <p class="sub" style="margin:0 auto">Coming soon on iPhone and Android.</p>
+    <div class="cta">
+      <span class="store"><small>Coming soon on the</small><b>App Store</b></span>
+      <span class="store"><small>Coming soon on</small><b>Google Play</b></span>
+    </div>
+  </div>
+</section>
 </main>
-<footer>&copy; 2026 Karthik Varma Mudunuri &middot; <a href="privacy.html">Privacy</a> &middot; <a href="terms.html">Terms</a></footer>
+
+<footer>
+  <div class="wrap">
+    <a class="brand" href="./" style="font-size:16px"><img src="assets/icon-180.png" alt="" width="24" height="24" style="width:24px;height:24px;border-radius:6px">Paisa</a>
+    <span>© 2026 Karthik Varma Mudunuri · Bhimavaram, India</span>
+    <div class="links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="mailto:support@thepaisa.in">support@thepaisa.in</a></div>
+  </div>
+</footer>
 </body>
 </html>
